@@ -1,4 +1,8 @@
 1.0.10
 - Update zone generation process. 
-- Fix no_trespass_gather mode
+- Fix no_trespass_gather mode when you can't gather after plugin install
+- Implement onlyconnected mode
+- Update chat command system
+- Now you can use the plugin with other plugins that also use ZoneManager
+
 
