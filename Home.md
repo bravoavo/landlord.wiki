@@ -1,3 +1,6 @@
+1.0.11
+- Updated zonename generation to give each zone a unique name
+
 1.0.10
 - Update zone generation process. 
 - Fix no_trespass_gather mode when you can't gather after plugin install
