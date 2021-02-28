@@ -1,5 +1,7 @@
 1.0.11
 - Updated zonename generation to give each zone a unique name
+- Added ability to edit gather percentage ratio
+- Added ability to disable gray circles
 
 1.0.10
 - Update zone generation process. 
