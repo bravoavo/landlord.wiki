@@ -1,3 +1,7 @@
+1.0.12
+- Added Clans support
+- Some errors fixed
+
 1.0.11
 - Updated zonename generation to give each zone a unique name
 - Added ability to edit gather percentage ratio
